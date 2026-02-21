@@ -16,9 +16,9 @@
             "homepage": "https://github.com/yadakhov"
         }
     ],
-    "require": {},
+    "require": [],
     "require-dev": {
-        "illuminate/database": "^8.35",
+        "illuminate/database": "^8.35|^13.0",
         "phpunit/phpunit": "^9.3.3"
     },
     "autoload": {
